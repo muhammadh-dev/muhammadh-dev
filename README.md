@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**muhammadh-dev/muhammadh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Muhammad Hassan**, a computer engineering student, self-taught developer, and passionate maker based in the **UAE** 🇦🇪.
 
-Here are some ideas to get you started:
+I love combining code with purpose — turning ideas into smart, impactful systems, especially around **AI**, **cybersecurity**, and **automated tech**. Whether it's building AI-powered F1 analytics or Arduino-based hardware systems, I believe in solving real-world problems through deep-tech innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When I'm not coding or exploring PyTorch, you'll find me diving into in-depth research about mechanical-engineering concepts (hehe i like anything with an engine), sketching new project ideas in Notion, or tinkering with my dream PC setup.
+
+---
+
+### 🧠 Fun facts:
+- I rarely show my face online (mystery is the brand 😎)
+- I love the desert, karak, and books
+- I'm obsessed with both **tech** and **turbos** — coding by night, racing by heart
+
+---
+
